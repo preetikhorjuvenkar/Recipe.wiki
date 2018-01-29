@@ -11,7 +11,7 @@ The instructions provided below specify the steps to build [Istio](https://githu
 
 ### Prerequisites:
 * Go ( Only for RHEL and SLES ) -- Instructions for building Go can be found [here](https://github.com/linux-on-ibm-z/docs/wiki/Building-Go)
-* Istio Proxy  -- Instructions for building Proxy can be found [here](https://github.com/linux-on-ibm-z/docs/wiki/Building-Istio-Proxy)
+* Istio Proxy  -- Instructions for building Istio Proxy can be found [here](https://github.com/linux-on-ibm-z/docs/wiki/Building-Istio-Proxy)
 
 ## Step 1: Install the dependencies
 
@@ -93,7 +93,7 @@ The instructions provided below specify the steps to build [Istio](https://githu
 ```  
 #### 2.3)  Edit `<source_root>/pilot/proxy/envoy/BUILD` file to refer to a local Envoy binary from a tar file
 
-Copy the Envoy binary <envoy_binary_path> build from the Proxy recipe in a local folder, and create a tar folder with Envoy binary in said path.
+Copy the Envoy binary <envoy_binary_path> built from the [Istio Proxy](https://github.com/istio/proxy) recipe in a local folder, and create a tar folder with Envoy binary in said path.
   ```bash
   cd <source_root>
   mkdir -p usr/local/bin/
